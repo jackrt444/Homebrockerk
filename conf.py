@@ -1,6 +1,5 @@
 # Token do bot Telegram
-TELEGRAM_TOKEN = "AAEUHRLfwCYObWV9Wesh4HpVx35L4jBR-QU
-"
+TELEGRAM_TOKEN = "AAEUHRLfwCYObWV9Wesh4HpVx35L4jBR-QU"
 
 # ID do seu chat pessoal no Telegram
 TELEGRAM_CHAT_ID = 9242313979
